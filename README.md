@@ -6,17 +6,17 @@ I'm a Cloud & DevOps learner currently building hands-on skills with AWS and Dev
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🌱 Currently learning: AWS, Terraform, Docker, Kubernetes and Linux.
-- 🏗️ Building hands-on projects after every learning module.
-- ☁️ Exploring AWS cloud services and DevOps practices.
-- 🔐 Practising AWS IAM, users, groups, policies and MFA.
-- 💡 Interested in learning new cloud technologies and improving my practical skills.
+- Currently learning: AWS, Terraform, Docker, Kubernetes and Linux.
+- Building hands-on projects after every learning module.
+- Exploring AWS cloud services and DevOps practices.
+- Practising AWS IAM, users, groups, policies and MFA.
+- Interested in learning new cloud technologies and improving my practical skills.
 
 ---
 
-## 🛠️ Skills
+## Skills
 
 | Category | Tools |
 |---|---|
@@ -30,18 +30,20 @@ I'm a Cloud & DevOps learner currently building hands-on skills with AWS and Dev
 
 ---
 
-## 📁 Projects
+## Projects
 
 | # | Project | Description | Repository |
+|---|---|---|---|
 | 01 | AWS IAM: Users, Groups & MFA | Hands-on practice with IAM users, groups, policies and MFA | [View](https://github.com/manjiri-sonawane/aws-iam-user-group-mfa) |
+| 02 | AWS EC2: Build Your Own EC2 | Hands-on practice creating and connecting to an EC2 instance | [View](https://github.com/manjiri-sonawane/aws-ec2-instance-hands-on) |
 
 > More projects will be added as I complete each learning module.
 
 ---
 
-## 📬 Connect With Me
+## Connect With Me
 
-- 📧 Email: manjiripundlik18@gmail.com
+- Email: manjiripundlik18@gmail.com
 ---
 
 *This profile is updated as I continue my Cloud & DevOps learning journey.*
